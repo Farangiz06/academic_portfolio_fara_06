@@ -1,0 +1,32 @@
+{
+  "pages": [
+    {
+      "id": "p-1",
+      "title": {
+        "uz": "Bolalik",
+        "ru": "Детство",
+        "en": "Childhood"
+      },
+      "text": {
+        "uz": "Bolalikdan o‘qishga qiziqardim...",
+        "ru": "С детства любила учиться...",
+        "en": "I loved learning since childhood..."
+      },
+      "image": "/placeholder.jpg"
+    },
+    {
+      "id": "p-2",
+      "title": {
+        "uz": "Talabalik",
+        "ru": "Студенчество",
+        "en": "Student Life"
+      },
+      "text": {
+        "uz": "Universitetda ilmiy loyihalarda qatnashdim...",
+        "ru": "Участвовала в научных проектах...",
+        "en": "Participated in research projects..."
+      },
+      "image": "/placeholder.jpg"
+    }
+  ]
+}

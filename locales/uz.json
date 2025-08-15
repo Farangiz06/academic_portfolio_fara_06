@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "bio": "BIO",
+    "articles": "Maqolalar",
+    "achievements": "Yutuqlar",
+    "contact": "Aloqa",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Egamberdiyeva Farangiz — Talaba, Tadqiqotchi",
+    "desc": "Ilmiy qiziqishlarim: neyrobiologiya, ta'lim texnologiyalari va web dasturlash.",
+    "ctaBio": "BIO",
+    "ctaArticles": "Maqolalar",
+    "slogan": "Bilim — kuch, izlanish — yo‘l."
+  },
+  "home": {
+    "latestArticles": "Oxirgi maqolalar",
+    "latestAchievement": "Oxirgi yutuq",
+    "stats": "Statistika",
+    "totalArticles": "Jami maqolalar",
+    "totalViews": "Jami ko‘rishlar",
+    "totalAchievements": "Jami yutuqlar"
+  },
+  "bio": {
+    "title": "Tarjimai hol",
+    "addPage": "Sahifa qo‘shish"
+  },
+  "articles": {
+    "title": "Maqolalar",
+    "views": "Ko‘rishlar",
+    "likes": "Yoqtirishlar",
+    "comments": "Izohlar"
+  },
+  "achievements": {
+    "title": "Yutuqlar va Sertifikatlar"
+  },
+  "contact": {
+    "title": "Aloqa",
+    "name": "Ism",
+    "email": "Email",
+    "message": "Xabar matni",
+    "send": "Yuborish",
+    "sent": "Xabar yuborildi! Rahmat."
+  },
+  "auth": {
+    "loginTitle": "Admin tizimiga kirish",
+    "email": "Email",
+    "password": "Parol",
+    "login": "Kirish"
+  },
+  "common": {
+    "language": "Til",
+    "uz": "O‘zbek",
+    "ru": "Rus",
+    "en": "Ingliz"
+  }
+}

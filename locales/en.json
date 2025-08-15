@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "home": "Home",
+    "bio": "BIO",
+    "articles": "Articles",
+    "achievements": "Achievements",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Farangiz Egamberdiyeva — Student, Researcher",
+    "desc": "Interests: neurobiology, ed‑tech and web development.",
+    "ctaBio": "BIO",
+    "ctaArticles": "Articles",
+    "slogan": "Knowledge is power, inquiry is the way."
+  },
+  "home": {
+    "latestArticles": "Latest Articles",
+    "latestAchievement": "Latest Achievement",
+    "stats": "Stats",
+    "totalArticles": "Total Articles",
+    "totalViews": "Total Views",
+    "totalAchievements": "Total Achievements"
+  },
+  "bio": {
+    "title": "Biography",
+    "addPage": "Add page"
+  },
+  "articles": {
+    "title": "Articles",
+    "views": "Views",
+    "likes": "Likes",
+    "comments": "Comments"
+  },
+  "achievements": {
+    "title": "Achievements & Certificates"
+  },
+  "contact": {
+    "title": "Contact",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "sent": "Message sent! Thank you."
+  },
+  "auth": {
+    "loginTitle": "Admin Login",
+    "email": "Email",
+    "password": "Password",
+    "login": "Login"
+  },
+  "common": {
+    "language": "Language",
+    "uz": "Uzbek",
+    "ru": "Russian",
+    "en": "English"
+  }
+}

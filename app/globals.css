@@ -1,0 +1,52 @@
+
+:root {
+  --gold: #C5A217;
+  --text: #1a1a1a;
+  --bg: #ffffff;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif; color: var(--text); background: var(--bg); }
+
+a { color: inherit; text-decoration: none; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+
+/* Header */
+header { border-bottom: 1px solid rgba(0,0,0,0.06); background: #fff; position: sticky; top: 0; z-index: 50;}
+nav { display:flex; align-items:center; justify-content:space-between; padding: 14px 0;}
+.navlinks { display:flex; gap:18px; align-items:center; }
+.brand { font-weight: 700; letter-spacing: .3px; color: var(--gold); }
+
+/* Hero */
+.hero { padding: 80px 0; background: linear-gradient(135deg, #fff, #fff6d9); border-bottom: 1px solid rgba(0,0,0,0.06); }
+.hero h1 { font-size: clamp(28px, 5vw, 44px); margin: 0 0 12px; }
+.hero p { font-size: clamp(16px, 2.5vw, 20px); opacity:.9; max-width: 800px; }
+.hero .cta { display:flex; gap:12px; margin-top: 18px; }
+.btn { border:1px solid var(--gold); padding:10px 16px; border-radius:10px; }
+.btn.gold { background: var(--gold); color:#fff; border-color: var(--gold); }
+
+/* Cards & grids */
+.grid { display:grid; gap:16px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.card { border:1px solid rgba(0,0,0,0.08); border-radius: 12px; padding: 14px; background:#fff; }
+.card h3 { margin-top: 0; }
+.stat { text-align:center; padding: 18px; border-radius:12px; background:#fff; border:1px solid rgba(0,0,0,0.08); }
+
+/* Footer */
+footer { border-top: 1px solid rgba(0,0,0,0.06); padding: 24px 0; margin-top: 40px; background:#fff; text-align:center; }
+
+/* Flipbook (simple) */
+.flipbook { perspective: 2000px; position: relative; margin: 20px 0; }
+.flipbook .book { width: 100%; max-width: 900px; height: 520px; margin: 0 auto; position: relative; }
+.page { position: absolute; width: 50%; height: 100%; top: 0; overflow: hidden; background: #fff; border:1px solid rgba(0,0,0,0.08); }
+.page.left { left: 0; border-right: none; border-radius: 12px 0 0 12px; }
+.page.right { right: 0; border-left: none; border-radius: 0 12px 12px 0; }
+.page .inner { padding: 18px; height:100%; display:flex; flex-direction:column; gap:10px;}
+.page img { max-width:100%; height: 220px; object-fit: cover; border-radius: 8px; }
+.flip-controls { display:flex; gap: 10px; justify-content:center; margin-top: 12px; }
+@media (max-width: 800px) {
+  .flipbook .book, .page { position: static; width: 100%; height: auto; }
+  .page { border-radius: 12px; margin-bottom: 12px; }
+}
+
+/* Anti-copy */
+.noselect { -webkit-user-select: none; -ms-user-select: none; user-select: none; }

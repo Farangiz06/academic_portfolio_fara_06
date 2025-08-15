@@ -1,0 +1,23 @@
+{
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": {
+        "uz": "Sertifikat — Data Science",
+        "ru": "Сертификат — Data Science",
+        "en": "Certificate — Data Science"
+      },
+      "desc": {
+        "uz": "Kursni muvaffaqiyatli yakunladim.",
+        "ru": "Успешно завершила курс.",
+        "en": "Successfully completed a course."
+      },
+      "media": {
+        "type": "image",
+        "src": "/placeholder.jpg"
+      },
+      "date": "2024-11-01",
+      "org": "Open Institute"
+    }
+  ]
+}
